@@ -1,4 +1,4 @@
-## Hi there 👋
+## COACHTECH でフルスタックWeb開発を学習中です。
 
 <!--
 **serikawa-ayami/serikawa-ayami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
